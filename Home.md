@@ -1,4 +1,5 @@
-# Proyecto 2 de algoritmoS y estructuras de datos I Instituto tecnológico de Costa Rica
+# Instituto Tecnológico de Costa Rica
+# Proyecto 2 de algoritmos y estructuras de datos I
 
 ### Profesor:
 
