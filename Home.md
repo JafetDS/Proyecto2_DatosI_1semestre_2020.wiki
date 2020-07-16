@@ -17,5 +17,5 @@
 ### WORKING PROGRESS
 
 * Lucid Chart-Diagrama de clases
-* Falta creación Jira-Planeamiento del proyecto
+* [Jira-Planeamiento del proyecto](https://dixon.atlassian.net/secure/RapidBoard.jspa?rapidView=4&projectKey=PD2&view=planning&issueLimit=100)
 * GitHub-Controlador de versiones
