@@ -26,7 +26,13 @@ Se nos pide crear una aplicación móvil ya sea para Android o IOS, llamada Cock
 
 ## Descripción de las estructuras de datos utilizados
 ### Arbol Binario
-Creamos un Árbol binario para almacenar los perfiles de los usuarios inscritos en la aplicación, ya su método de búsqueda es muy eficiente. El Árbol  binario cuenta con un puntero conocido como "Nodo", también cuenta con sus funciones básicas, como Contains, Insert y delete.}
+Creamos un Árbol binario para almacenar los perfiles de los usuarios y chefs inscritos en la aplicación, ya su método de búsqueda es muy eficiente. El Árbol  binario cuenta con un puntero conocido como "Nodo", también cuenta con sus métodos básicos, como Contains, Insert y delete.}
 
 ### Árbol AVL
-Este lo uitlizamos  
+Este lo utilizamos para el manejo de las recetas creadas y publicadas dentro de la aplicación, al igual que el árbol binario, su algoritmo de búsqueda es realmente eficiente, ya que para este tipo de árbol se tiene que tener el árbol perfectamente balanceado. Este al igual que el arbol binario cuenta con las funciones básicas, como Insert, Delete, pero ademas de eso también cuenta con otros métodos, como Balance.
+
+### Árbol Splay
+
+
+## Descripción de los algoritmos desarrollados
+## 
