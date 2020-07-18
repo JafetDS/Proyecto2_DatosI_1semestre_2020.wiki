@@ -16,7 +16,7 @@
 
 ### WORKING PROGRESS
 
-* [Lucid Chart-Diagrama de clases](link)
+* [Lucid Chart-Diagrama de clases](https://app.lucidchart.com/invitations/accept/2abd4f11-448c-4714-88a5-3e310cbdbd56)
 * [Jira-Planeamiento del proyecto](https://dixon.atlassian.net/secure/RapidBoard.jspa?rapidView=4&projectKey=PD2&view=planning&issueLimit=100)
 * [GitHub-Controlador de versiones](https://github.com/JafetDS/Proyecto2_DatosI_1semestre_2020)
 
