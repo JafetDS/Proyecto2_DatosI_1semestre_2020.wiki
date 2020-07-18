@@ -18,7 +18,7 @@
 
 * Lucid Chart-Diagrama de clases
 * [Jira-Planeamiento del proyecto](https://dixon.atlassian.net/secure/RapidBoard.jspa?rapidView=4&projectKey=PD2&view=planning&issueLimit=100)
-* GitHub-Controlador de versiones
+* [GitHub-Controlador de versiones](https://github.com/JafetDS/Proyecto2_DatosI_1semestre_2020)
 
 # Documentación Externa
 ## Breve Descripción del problema
