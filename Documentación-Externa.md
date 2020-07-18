@@ -32,7 +32,7 @@ Creamos un Árbol binario para almacenar los perfiles de los usuarios y chefs in
 Este lo utilizamos para el manejo de las recetas creadas y publicadas dentro de la aplicación, al igual que el árbol binario, su algoritmo de búsqueda es realmente eficiente, ya que para este tipo de árbol se tiene que tener el árbol perfectamente balanceado. Este al igual que el arbol binario cuenta con las funciones básicas, como Insert, Delete, pero ademas de eso también cuenta con otros métodos, como Balance.
 
 ### Árbol Splay
-
+Este se utiliza para guardar la información de las empresas, se utiliza este con la finalidad de su eficiencia a la hora de frecuentar los nodos, o sea, entre mas frecuente sea el uso del nodo, mas rápido de acceder se vuelve y así al contrario con los menos usados. Este al igual cuenta con los métodos básicos, como Insertar y delete, pero ademas de esos cuenta con sus métodos para su rotación, Zig, Zig-Zag y Zig-Zig.
 
 ## Descripción de los algoritmos desarrollados
 ## 
