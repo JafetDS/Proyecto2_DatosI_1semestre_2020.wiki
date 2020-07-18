@@ -23,3 +23,10 @@
 # Documentación Externa
 ## Breve Descripción del problema
 Se nos pide crear una aplicación móvil ya sea para Android o IOS, llamada CockTime, de tipo Red Social, que funcione para unir a toda la comunidad de chefs del mundo y a empresas(restaurantes, hoteles), en ella se compartirán recetas y tips gastronómicos. Esta se creara mediante la arquitectura cliente-servidor con la implementación de un REST API. La aplicación tendrá un feed donde se verán las recetas o tips de personas o empresas que sigues llamado "NewsFeed", este será la primera pagina que se verá al entrar a la aplicación, también contara con un apartado de "Búsqueda", en el se podrá realizar búsquedas de personas, chefs y empresas, debe contar con un apartado de "Crear receta", para que los usuarios puedan crear y compartir sus propias recetas, también se debe incluir un apartado de "Notificaciones", para que el usuario reciba notificaciones cuando una persona interactua con alguna de sus recetas, y por ultimo la aplicación debe contar con un apartado de "Mi Perfil", donde se podrá editar el perfil y también se podrá revisar o ver sus propias recetas.
+
+## Descripción de las estructuras de datos utilizados
+### Arbol Binario
+Creamos un Árbol binario para almacenar los perfiles de los usuarios inscritos en la aplicación, ya su método de búsqueda es muy eficiente. El Árbol  binario cuenta con un puntero conocido como "Nodo", también cuenta con sus funciones básicas, como Contains, Insert y delete.}
+
+### Árbol AVL
+Este lo uitlizamos  
